@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+     <link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/ea696f7391.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+    <div id="container">
+        <nav>
+            <img src="my-logo.png" class="logo">
+            <ul id="sidemenu">        
+                <li><a href="# header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Porfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-circle-xmark" onclick="closemenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+        <div class="header_text">
+            <p>Software Engineer</p>
+            <h1>Hi! I am <span>
+          Fatima
+            </span> <br> currently studied in lcwu</h1>
+        </div>
+    </div>
+    </div>
+    <div id="about">
+        <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+             <img src="png image.png">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About me</h1>
+                <p>I am Fatima Ahmad, a passionate Front-End Developer and UI/UX enthusiast. I enjoy creating responsive and user-friendly web experiences with clean, modern designs. Currently, I am honing my skills in JavaScript, HTML, CSS, and Google Sheets integration to build practical web solutions.</p>
+                    <div class="tab-title">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                         <p class="tab-links"onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills" >
+                        <ul>
+                            <li><span>Web designing </span></li>
+                            <li><span>Digital marketing </span></li>
+                            <li><span>Graphic designing</span></li>
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>I am currently gaining practical experience in web development and design through academic projects and self-learning. I am continuously improving my technical skills and applying them in real-world practice.</span></li>
+                           
+                        </ul>
+                    </div>
+                     <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>Matric(science) : 2022</span></li>
+                            <li><span>Intermediate(pre_medical): 2024 </span></li>
+                            <li><span>BSSE:2024_2028</span></li>
+                        </ul>
+                    </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1> 
+            <div class="Services-list">
+                <div>
+                  <i class="fa-solid fa-code"></i>
+                    <h2>Web design</h2>
+                    <p>Turning your ideas into clean, clickable realities. If you can dream it, I can code it."</p>
+                    <a href="#">Learn more</a>
+                </div>
+                 <div>
+                 <i class="fa-solid fa-crop"></i>
+                    <h2>Graphic design</h2>
+                    <p>I create professional logos and digital materials that help your business look consistent, professional, and memorable.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                  <i class="fa-brands fa-searchengin"></i>
+                    <h2>Digital Marketing</h2>
+                    <p>I combine creative storytelling with technical SEO to build a strong, scalable online identity.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="portfolio">
+        <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+             <img src="Screenshot 2026-02-10 173323.png" >
+             <div class="layer">
+                <h3>Admission form</h3>
+                <p>A user-friendly web form using HTML or CSS </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div> 
+            </div>
+            <div class="work">
+                <img src="social-media-poster.png" >
+                <div class="layer">
+                <h3>Social media poster</h3>
+                <p>“Designs that speak louder than words! </p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+             <div class="work">
+                <img src= "newsletter.jpg" >
+                <div class="layer">
+                <h3>Newsletter</h3>
+                <p>“Learn the latest marketing trends, social media hacks, and strategies to make your brand shine online.</p>
+                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+             </div>
+            </div>
+            
+        </div>
+        <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!-- -----------------contact------------- -->
+   <div id="contact">
+    <div class="container">
+        <div class="row">
+       <div class="contact-left">
+        <h1 class="sub-title">Contact Me</h1>
+        <p ><i class="fa-regular fa-paper-plane"></i>contact@example.com</p>
+        <p><i class="fa-solid fa-phone"></i>12345678910</p>
+        <div class="social-icons">
+            <a href="https://facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+             <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+               <a href=""><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <a href="" class="btn btn2">Download CV</a>
+       </div> 
+
+       <div class="contact-right">
+   <form name="contact-sheet">
+        <input type="text" name="Name" placeholder="Enter your Name" required>
+        <input type="email" name="email" placeholder="Enter your Email" required>
+        <textarea name="Message" placeholder="Enter your Message" required></textarea>
+         <button type="submit " class="btn btn2">Submit</button>
+</form>
+<span id="mssg"></span>
+       </div>
+       </div>
+    </div>
+    <div class="copyright">
+        <p>© 2026 Fatima Ahmad. <i class="fa-solid fa-heart"></i>All Rights Reserved</p>
+    </div>
+   </div>
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for (tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+         for (tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+         document.getElementById(tabname).classList.add("active-tab");
+    }
+</script> 
+<script>
+    var sidemenu=document.getElementById("sidemenu");
+    function openmenu(){
+        sidemenu.style.right="0";
+
+    }
+     function closemenu(){
+        sidemenu.style.right="-200px";
+        
+    }
+</script>
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbxY0UXSAa-QIq7PWK7QWK4BFQc7rbfcOjSx5dNc9qeWglBLWlqAXdbW0R4wHDxDGxXZ/exec'
+  const form = document.forms['contact-sheet']
+  const mssg= document.getElementById("mssg")
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        mssg.innerHTML="Message sent successfully"
+        setTimeout(function(){
+            mssg.innerHTML=" "
+        },5000)
+        form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
